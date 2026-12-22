@@ -1,0 +1,13 @@
+opencv-python>=5.0.0
+mediapipe>=1.0.0
+pillow>=11.0.0
+
+# Acik sozluklu tanima (SigLIP). Bunlar olmadan da calisir; --acik yok kipine
+# duser ve eski EfficientNet boru hatti kullanilir.
+#
+# DirectML, CUDA degil: onnxruntime-gpu'nun CUDA saglayicisi CUDA 13 + cuDNN 9
+# DLL'leri istiyor ve bu kutuphanelerin Windows tekerlekleri PyPI'da yok
+# (yalnizca 0.0.0a0 yer tutucu paketleri var). DirectML ayni GPU'yu hicbir CUDA
+# bagimliligi olmadan surer. Olcum: SigLIP so400m CPU 2175 ms -> DML 78 ms.
+onnxruntime-directml>=1.24.0
+tokenizers>=0.23.0        # yalniz gomu_uret.py kullanir

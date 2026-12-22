@@ -1,0 +1,1539 @@
+{
+ "kurulum": {
+  "model": "lite0",
+  "acik": "yok",
+  "iki_sinif": false,
+  "tta": null
+ },
+ "satirlar": [
+  {
+   "kare": "bardak_0",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_1",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_10",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_11",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_12",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_13",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_14",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_15",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_16",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_17",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_18",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_19",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.571,
+   "kaynak": "dedektor",
+   "emin": true
+  },
+  {
+   "kare": "bardak_2",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_3",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_4",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_5",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": "bardak",
+   "durum": "dogru",
+   "skor": 0.259,
+   "kaynak": "siniflandirici",
+   "emin": false
+  },
+  {
+   "kare": "bardak_6",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": "bardak",
+   "durum": "dogru",
+   "skor": 0.208,
+   "kaynak": "siniflandirici",
+   "emin": false
+  },
+  {
+   "kare": "bardak_7",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_8",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bardak_9",
+   "grup": "sözlükte var",
+   "beklenen": "bardak",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_0",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_1",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_10",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_11",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_12",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_13",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_14",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_15",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_16",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_17",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_18",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": "saat",
+   "durum": "yanlis",
+   "skor": 0.679,
+   "kaynak": "dedektor",
+   "emin": true
+  },
+  {
+   "kare": "bos-yumruk_19",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": "saat",
+   "durum": "yanlis",
+   "skor": 0.567,
+   "kaynak": "dedektor",
+   "emin": true
+  },
+  {
+   "kare": "bos-yumruk_2",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": "saat",
+   "durum": "yanlis",
+   "skor": 0.708,
+   "kaynak": "dedektor",
+   "emin": true
+  },
+  {
+   "kare": "bos-yumruk_3",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_4",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_5",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_6",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_7",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_8",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos-yumruk_9",
+   "grup": "sessizlik",
+   "beklenen": "bos-yumruk",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_0",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_1",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_10",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_11",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_12",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_13",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_14",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_15",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_16",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_17",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_18",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_19",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_2",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_3",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_4",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_5",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_6",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_7",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_8",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "bos_9",
+   "grup": "sessizlik",
+   "beklenen": "bos",
+   "tahmin": null,
+   "durum": "dogru",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_0",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_1",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_10",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_11",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_12",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_13",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_14",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_15",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_16",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_17",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_18",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_19",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_2",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_20",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_21",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_22",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_23",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_3",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kalem_4",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_5",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_6",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_7",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_8",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kalem_9",
+   "grup": "sözlükte yok",
+   "beklenen": "kalem",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kart_0",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kart_1",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kart_10",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.444,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "kart_11",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.347,
+   "kaynak": "siniflandirici",
+   "emin": true
+  },
+  {
+   "kare": "kart_12",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kart_13",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.737,
+   "kaynak": "dedektor",
+   "emin": true
+  },
+  {
+   "kare": "kart_14",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.723,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "kart_15",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.741,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "kart_16",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.693,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "kart_17",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.578,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "kart_18",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.601,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "kart_19",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.657,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "kart_2",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kart_3",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "kumanda",
+   "durum": "yanlis",
+   "skor": 0.613,
+   "kaynak": "dedektor",
+   "emin": true
+  },
+  {
+   "kare": "kart_4",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.573,
+   "kaynak": "siniflandirici",
+   "emin": true
+  },
+  {
+   "kare": "kart_5",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.669,
+   "kaynak": "siniflandirici",
+   "emin": true
+  },
+  {
+   "kare": "kart_6",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.72,
+   "kaynak": "siniflandirici",
+   "emin": true
+  },
+  {
+   "kare": "kart_7",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.764,
+   "kaynak": "siniflandirici",
+   "emin": true
+  },
+  {
+   "kare": "kart_8",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kart_9",
+   "grup": "sözlükte yok",
+   "beklenen": "kart",
+   "tahmin": "cep telefonu",
+   "durum": "yanlis",
+   "skor": 0.459,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "kulaklik_0",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_1",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_10",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_11",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_12",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kulaklik_13",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kulaklik_14",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kulaklik_15",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "kulaklik_16",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_17",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_18",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_19",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_2",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_3",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_4",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_5",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_6",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_7",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_8",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "kulaklik_9",
+   "grup": "sözlükte yok",
+   "beklenen": "kulaklik",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_0",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_1",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_10",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_11",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_12",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "sarj-kablosu_13",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "sarj-kablosu_14",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "sarj-kablosu_15",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "sarj-kablosu_16",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "sarj-kablosu_17",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "sarj-kablosu_18",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "sarj-kablosu_19",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_2",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_3",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_4",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_5",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_6",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_7",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_8",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "sarj-kablosu_9",
+   "grup": "sözlükte yok",
+   "beklenen": "sarj-kablosu",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "telefon_0",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_1",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_10",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_11",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_12",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_13",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_14",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_15",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_16",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "telefon_17",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "telefon_18",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "telefon_19",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_2",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_3",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_4",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": "cep telefonu",
+   "durum": "dogru",
+   "skor": 0.416,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "telefon_5",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "telefon_6",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "sessiz",
+   "skor": null,
+   "kaynak": null,
+   "emin": null
+  },
+  {
+   "kare": "telefon_7",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": "cep telefonu",
+   "durum": "dogru",
+   "skor": 0.293,
+   "kaynak": "dedektor+sinif",
+   "emin": true
+  },
+  {
+   "kare": "telefon_8",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  },
+  {
+   "kare": "telefon_9",
+   "grup": "sözlükte var",
+   "beklenen": "telefon",
+   "tahmin": null,
+   "durum": "elyok"
+  }
+ ]
+}
